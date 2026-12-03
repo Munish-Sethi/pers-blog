@@ -1,4 +1,5 @@
 ---
+date: 2025-07-05
 description: Part 2 covering NIC re-creation and IP re-assignment for Azure VMs restored from backup, using the attachnics.ps1 PowerShell script for true like-for-like DR.
 ---
 

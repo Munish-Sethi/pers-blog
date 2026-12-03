@@ -1,4 +1,5 @@
 ---
+date: 2025-06-27
 description: Retrieving Microsoft Teams phone number assignments for Entra ID users by combining Python with PowerShell Teams modules.
 ---
 

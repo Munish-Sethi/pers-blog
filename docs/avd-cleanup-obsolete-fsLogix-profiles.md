@@ -1,4 +1,5 @@
 ---
+date: 2025-06-22
 description: A Bash script approach for identifying obsolete FSLogix profile containers in Azure Files based on last-modified date to cut storage costs and improve AVD performance.
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: 2025-07-06
 description: Part 1 of an Azure BCP/DR series: building the resource group, storage, and network foundation in a secondary region using Bicep for cost-effective backup-based disaster recovery.
 ---
 

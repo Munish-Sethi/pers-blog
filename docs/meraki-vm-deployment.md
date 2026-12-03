@@ -1,4 +1,5 @@
 ---
+date: 2025-06-26
 description: Deploying a Cisco Meraki vMX virtual appliance in Azure with a Bicep template for SD-WAN connectivity between Azure and on-premises locations.
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: 2025-06-13
 description: Building a timezone-aware Python job scheduler for containerized environments using the schedule library, threading, and Supervisor for auto-start.
 ---
 

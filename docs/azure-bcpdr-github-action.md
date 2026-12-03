@@ -1,4 +1,5 @@
 ---
+date: 2025-07-07
 description: Automating a full Azure backup-and-restore disaster recovery run end-to-end with GitHub Actions workflows for infrastructure, VM restore, and NIC attachment.
 ---
 

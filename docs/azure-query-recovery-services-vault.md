@@ -1,4 +1,5 @@
 ---
+date: 2025-06-12
 description: Querying Azure Recovery Services Vault backup details with the Python SDK and a service principal for compliance reporting and operational analysis.
 ---
 

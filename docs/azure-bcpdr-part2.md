@@ -1,4 +1,5 @@
 ---
+date: 2025-07-06
 description: Part 2 of an Azure BCP/DR series: deploying the Fortinet firewall, VPN, and compute resources and restoring VMs into the DR region with Bicep and PowerShell.
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: 2025-06-10
 description: Retrieving Entra ID device inventory and registered-user information programmatically with Python and the Microsoft Graph API.
 ---
 

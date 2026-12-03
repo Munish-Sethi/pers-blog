@@ -1,4 +1,5 @@
 ---
+date: 2025-06-09
 description: Retrieving Entra ID users along with their group memberships and license assignments using Python and the Microsoft Graph API.
 ---
 

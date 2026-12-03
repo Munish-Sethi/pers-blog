@@ -1,4 +1,5 @@
 ---
+date: 2025-06-17
 description: Running an Azure Container Instance Bicep deployment through a GitHub Actions workflow, covering build, push, and deploy steps.
 ---
 

@@ -1,4 +1,5 @@
 ---
+date: 2025-06-24
 description: Integrating Nagios monitoring with ServiceDesk Plus ITSM using Python to automatically open and close tickets based on monitoring events.
 ---
 

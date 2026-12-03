@@ -1,4 +1,5 @@
 ---
+date: 2025-07-03
 description: A Bash script using the GitHub CLI and jq to bulk-delete all deployments from a GitHub repository, since no UI option exists for this.
 ---
 

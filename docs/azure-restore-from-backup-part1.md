@@ -1,4 +1,5 @@
 ---
+date: 2025-07-04
 description: Part 1 of a two-part series automating Azure VM restore from Recovery Services Vault backups across regions using the restorevms.ps1 PowerShell script.
 ---
 

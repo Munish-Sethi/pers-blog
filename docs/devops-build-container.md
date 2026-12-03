@@ -1,4 +1,5 @@
 ---
+date: 2025-06-15
 description: Explaining the Dockerfile and requirements.txt used to build a Python-based Azure Container Instance image, including SQL Server driver setup.
 ---
 

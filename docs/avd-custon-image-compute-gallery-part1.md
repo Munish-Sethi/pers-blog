@@ -1,4 +1,5 @@
 ---
+date: 2025-06-19
 description: Building a custom Azure Virtual Desktop image with Bicep and publishing it to the Azure Compute Gallery, including cleaning up old image versions.
 ---
 

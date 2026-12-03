@@ -1,4 +1,5 @@
 ---
+date: 2025-07-02
 description: Automating UKG Dimensions integration execution (such as payroll exports) and DataView extraction via Hyperfind queries using Python.
 ---
 

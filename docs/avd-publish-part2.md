@@ -1,4 +1,5 @@
 ---
+date: 2025-06-20
 description: Deploying Azure Virtual Desktop VMs from a custom Compute Gallery image with Bicep, including domain join via a service account and post-deployment validation.
 ---
 

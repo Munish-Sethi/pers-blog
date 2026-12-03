@@ -1,4 +1,5 @@
 ---
+date: 2025-07-02
 description: A Python workflow for importing employee CSV data into Azure Fabric Data Warehouse using pyodbc and Azure Data Lake Storage Gen2.
 ---
 

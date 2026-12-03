@@ -1,4 +1,5 @@
 ---
+date: 2025-06-16
 description: Deploying Azure Container Instances with a Bicep Infrastructure-as-Code template, including secure parameters sourced from Azure Key Vault.
 ---
 
