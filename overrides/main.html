@@ -22,6 +22,7 @@
   {% set d = page.meta.date %}
   {% set _ = page.meta.update({
     "git_creation_date_localized_raw_iso_date": d.isoformat(),
+    "git_creation_date_localized_raw_iso_datetime": d.isoformat() ~ " 00:00:00",
     "git_creation_date_localized": '<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="' ~ d.strftime("%B %-d, %Y") ~ '">' ~ d.strftime("%B %-d, %Y") ~ '</span>'
   }) %}
 {% endif %}
@@ -37,9 +38,12 @@
     {% set title = config.site_name if is_home else (page.meta.title or page.title | striptags) %}
     {% set desc = page.meta.description or config.site_description %}
     {% set image = site ~ "assets/social-card.png" %}
-    {% set modified = page.meta.git_revision_date_localized_raw_iso_date %}
-    {#- Only emitted once the git plugin's creation date is enabled (batch 4) -#}
-    {% set published = page.meta.git_creation_date_localized_raw_iso_date %}
+    {#- Full ISO 8601 date-times with timezone, as Google expects. The plugin's
+        iso_datetime is "YYYY-MM-DD HH:MM:SS" in UTC (its default timezone). -#}
+    {% set m = page.meta.git_revision_date_localized_raw_iso_datetime %}
+    {% set c = page.meta.git_creation_date_localized_raw_iso_datetime %}
+    {% set modified = (m | replace(" ", "T")) ~ "Z" if m else none %}
+    {% set published = (c | replace(" ", "T")) ~ "Z" if c else none %}
 
     {#- Open Graph (LinkedIn, Facebook, Teams, Slack) and Twitter/X cards -#}
     <meta property="og:site_name" content="{{ config.site_name }}" />
