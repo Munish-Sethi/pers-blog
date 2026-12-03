@@ -6,6 +6,8 @@
         <meta name="description" content="Deploying Home Assistant on Hyper-V to unify pool equipment WiFi timers, multi-zone audio, and security cameras into one smart home platform, including Matter pitfalls.">
       
       
+        <meta name="author" content="Munish Sethi">
+      
       
         <link rel="canonical" href="https://munishsethi.com/smart-home-automation/">
       
@@ -57,6 +59,43 @@
     
   <meta name="google-site-verification" content="rGvhhCws2Kkh_2j7lgAkmDrs7a8ZtKDwTJdnxL_m_mU">
   <meta name="msvalidate.01" content="9869170E3DE4D60F1D140D32B60ABFDB">
+
+  
+    
+    
+    
+    
+    
+    
+    <meta property="og:site_name" content="Munish Sethi's Technical Blog">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Smart Home Automation with Home Assistant">
+    <meta property="og:description" content="Deploying Home Assistant on Hyper-V to unify pool equipment WiFi timers, multi-zone audio, and security cameras into one smart home platform, including Matter pitfalls.">
+    <meta property="og:url" content="https://munishsethi.com/smart-home-automation/">
+    <meta property="og:image" content="https://munishsethi.com/assets/social-card.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Munish Sethi's Technical Blog: practical enterprise IT solutions">
+    <meta property="og:locale" content="en_US">
+    
+      <meta property="article:author" content="https://munishsethi.com/about/">
+      <meta property="article:published_time" content="2026-05-13">
+      <meta property="article:modified_time" content="2026-05-13">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Smart Home Automation with Home Assistant">
+    <meta name="twitter:description" content="Deploying Home Assistant on Hyper-V to unify pool equipment WiFi timers, multi-zone audio, and security cameras into one smart home platform, including Matter pitfalls.">
+    <meta name="twitter:image" content="https://munishsethi.com/assets/social-card.png">
+    
+    
+    
+      
+      
+      
+      
+    
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://munishsethi.com/#website", "@type": "WebSite", "description": "Hands-on guides to MCP servers, Azure AI Foundry, SAP, Microsoft 365 and enterprise IT automation, drawn from real production projects.", "inLanguage": "en", "name": "Munish Sethi\u0027s Technical Blog", "publisher": {"@id": "https://munishsethi.com/#person"}, "url": "https://munishsethi.com/"}, {"@id": "https://munishsethi.com/#person", "@type": "Person", "jobTitle": "IT Director", "knowsAbout": ["Model Context Protocol (MCP)", "AI agents", "Azure AI Foundry", "Microsoft Azure", "Microsoft 365", "SAP", "IT automation"], "name": "Munish Sethi", "sameAs": ["https://www.linkedin.com/in/munish-sethi-a1a96b3", "https://github.com/Munish-Sethi"], "url": "https://munishsethi.com/about/"}, {"@id": "https://munishsethi.com/smart-home-automation/#article", "@type": "BlogPosting", "author": {"@id": "https://munishsethi.com/#person", "name": "Munish Sethi", "url": "https://munishsethi.com/about/"}, "dateModified": "2026-05-13", "datePublished": "2026-05-13", "description": "Deploying Home Assistant on Hyper-V to unify pool equipment WiFi timers, multi-zone audio, and security cameras into one smart home platform, including Matter pitfalls.", "headline": "Smart Home Automation with Home Assistant", "image": "https://munishsethi.com/assets/social-card.png", "inLanguage": "en", "isPartOf": {"@id": "https://munishsethi.com/#website"}, "mainEntityOfPage": "https://munishsethi.com/smart-home-automation/", "publisher": {"@id": "https://munishsethi.com/#person"}, "url": "https://munishsethi.com/smart-home-automation/"}]}</script>
+  
 
   <link href="../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
             html.glightbox-open { overflow: initial; height: 100%; }
@@ -238,6 +277,33 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="../about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     
     
     
@@ -252,10 +318,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
             
   
   
@@ -273,8 +339,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -619,10 +685,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
             
   
   
@@ -640,8 +706,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -734,10 +800,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
         
           
-          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
             
   
   
@@ -755,8 +821,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -892,7 +958,7 @@
   <span class="md-ellipsis">
     
   
-    Entra Users, User Groups and Licence assignments
+    Entra Users, User Groups and License Assignments
   
 
     
@@ -1060,7 +1126,7 @@
   <span class="md-ellipsis">
     
   
-    Building and Publishing an Custom Image
+    Building and Publishing a Custom Image
   
 
     
@@ -1116,7 +1182,7 @@
   <span class="md-ellipsis">
     
   
-    Cleanup Obsolete FXLogix Profiles(AVD)
+    Cleanup Obsolete FSLogix Profiles (AVD)
   
 
     
@@ -1144,7 +1210,7 @@
   <span class="md-ellipsis">
     
   
-    Business Coninuity Program / Diasister Recovery - Part 1
+    Business Continuity Program / Disaster Recovery - Part 1
   
 
     
@@ -1200,7 +1266,7 @@
   <span class="md-ellipsis">
     
   
-    Business Continuity Program / Disaster Recovery - Git Hub Action
+    Business Continuity Program / Disaster Recovery - GitHub Action
   
 
     
@@ -1297,10 +1363,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
         
           
-          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
             
   
   
@@ -1318,8 +1384,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1384,10 +1450,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
         
           
-          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
             
   
   
@@ -1405,8 +1471,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1555,10 +1621,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
         
           
-          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
             
   
   
@@ -1576,8 +1642,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_7">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1670,10 +1736,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9">
         
           
-          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
             
   
   
@@ -1691,8 +1757,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_8">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1813,10 +1879,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10">
         
           
-          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
             
   
   
@@ -1834,8 +1900,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_9">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1915,7 +1981,7 @@
   <span class="md-ellipsis">
     
   
-    Sharepoint Sites Enumeration
+    SharePoint Sites Enumeration
   
 
     
@@ -1943,7 +2009,7 @@
   <span class="md-ellipsis">
     
   
-    Sharepoint Document Library Enumeration
+    SharePoint Document Library Enumeration
   
 
     
@@ -1971,7 +2037,7 @@
   <span class="md-ellipsis">
     
   
-    Migrate Sharepoint Document Library to Azure File Share
+    Migrate SharePoint Document Library to Azure File Share
   
 
     
@@ -2055,7 +2121,7 @@
   <span class="md-ellipsis">
     
   
-    Deprovison User
+    Deprovision User
   
 
     
@@ -2111,7 +2177,7 @@
   <span class="md-ellipsis">
     
   
-    O365 and Proof Point Essentials - Part 1
+    O365 and Proofpoint Essentials - Part 1
   
 
     
@@ -2139,7 +2205,7 @@
   <span class="md-ellipsis">
     
   
-    O365 and Proof Point Essentials - Part 2
+    O365 and Proofpoint Essentials - Part 2
   
 
     
@@ -2167,7 +2233,7 @@
   <span class="md-ellipsis">
     
   
-    O365 and Proof Point Essentials - Part 3
+    O365 and Proofpoint Essentials - Part 3
   
 
     
@@ -2195,7 +2261,7 @@
   <span class="md-ellipsis">
     
   
-    O365 and Proof Point Essentials - Part 4
+    O365 and Proofpoint Essentials - Part 4
   
 
     
@@ -2223,7 +2289,7 @@
   <span class="md-ellipsis">
     
   
-    O365 and Proof Point Essentials - Part 5
+    O365 and Proofpoint Essentials - Part 5
   
 
     
@@ -2376,10 +2442,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11">
         
           
-          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
             
   
   
@@ -2397,8 +2463,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_10">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2521,10 +2587,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked="">
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_12" checked="">
         
           
-          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="">
             
   
   
@@ -2542,8 +2608,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
-          <label class="md-nav__title" for="__nav_11">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_12">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -2567,7 +2633,7 @@
   <span class="md-ellipsis">
     
   
-    Proof Point User Management
+    Proofpoint User Management
   
 
     
@@ -3400,6 +3466,7 @@
               
               <article class="md-content__inner md-typeset">
                 
+  
                   
 
 
@@ -3576,6 +3643,8 @@
     
   
   
+    
+  
 
 
   <aside class="md-source-file">
@@ -3585,10 +3654,19 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"></path></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="September 10, 2026 17:27:25 UTC">September 10, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="May 13, 2026 23:06:20 UTC">May 13, 2026</span>
   </span>
 
     
+    
+      
+  <span class="md-source-file__fact">
+    <span class="md-icon" title="Created">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"></path></svg>
+    </span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="May 13, 2026 23:06:20 UTC">May 13, 2026</span>
+  </span>
+
     
     
     
@@ -3599,6 +3677,20 @@
 
 
                 
+  
+    <aside class="author-box" aria-label="About the author">
+      <p class="author-box__name">Written by <a href="../about/">Munish Sethi</a></p>
+      <p>IT Director with 25+ years in enterprise IT, writing hands-on guides to AI agents, Azure, Microsoft 365 and SAP drawn from real production projects.</p>
+      <p class="author-box__links">
+        <a href="../about/">About me</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/munish-sethi-a1a96b3" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/Munish-Sethi" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </aside>
+  
+
               </article>
             </div>
           

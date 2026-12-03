@@ -1,0 +1,109 @@
+# Munish Sethi's Technical Blog
+
+> Hands-on guides to MCP servers, Azure AI Foundry, SAP, Microsoft 365 and enterprise IT automation, drawn from real production projects.
+
+Written by Munish Sethi, an IT Director with 25+ years in enterprise IT. Each article documents a real production project: the business problem, the design and trade-offs, and working code and step-by-step instructions.
+
+## About
+
+- [About Munish Sethi](https://munishsethi.com/about/): About Munish Sethi, an enterprise IT director with 25+ years in cloud, ERP, data and infrastructure, who writes hands-on guides to AI agents, MCP servers, Azure, SAP and Microsoft 365.
+
+## AI
+
+- [Data Analysis with LLM via MCP Server (csv/Parquet) stdio- Part 1](https://munishsethi.com/ai-claude-mcp-analytic-server-part1/): Part 1 of a series on building a custom local MCP server that lets Claude Desktop run natural-language queries against enterprise CSV and Parquet files using Polars.
+- [Data Analysis with LLM via MCP Server (database) stdio- Part 2](https://munishsethi.com/ai-claude-mcp-analytic-server-part2/): Extending a custom MCP server to run hybrid natural-language queries across both CSV/Parquet files and SQL Server databases with catalog-driven tool selection.
+- [Data Analysis with LLM via MCP Server (files/database) https- Part 3](https://munishsethi.com/ai-claude-mcp-analytic-server-part3/): Turning a local stdio MCP server into a production HTTPS service secured with Azure Entra ID OAuth 2.0 and multi-tenant, containerized deployment.
+- [Debugging MCP Servers (Https) with VS Code - Part 4](https://munishsethi.com/ai-claude-mcp-analytic-server-part4/): A debugging workflow for HTTPS-based MCP servers using VS Code's Python debugger and Cloudflare Tunnels to test OAuth flows locally without redeploying.
+- [Building an Enterprise Multi-Agent AI System with Microsoft Teams](https://munishsethi.com/ai-multi-agent/): Architecture and implementation of a production multi-agent AI assistant for Microsoft Teams, combining an Azure AI Foundry RAG agent, a local tool agent, and an MCP data-analysis agent.
+- [From a Custom Multi-Agent Bot to Azure AI Foundry - Part 1 (Architecture, Components and Why I Moved)](https://munishsethi.com/ai-foundry-agent-part1/): Part 1 - why I replaced a custom multi-agent Teams bot with an Azure AI Foundry agent, an authenticated MCP server and Logic Apps, and why Microsoft 365 Copilot Chat became the entry point.
+- [From a Custom Multi-Agent Bot to Azure AI Foundry - Part 2 (Step-by-Step Build)](https://munishsethi.com/ai-foundry-agent-part2/): Part 2 - step-by-step build of an Azure AI Foundry help desk agent - Entra app roles, OAuth identity passthrough to an MCP server, SAP reset tools, Logic Apps and Copilot publishing.
+- [Exposing OneStream Financial Data to an LLM — Live CEO/CFO Analytics via MCP](https://munishsethi.com/ai-claude-mcp-onestream-mcp-financial-analytics/): Connecting an MCP server directly to OneStream's REST API so executives can query live financial cube data conversationally through Claude, secured via Azure OAuth.
+- [SAP + AI: Did Moving to SaaS Quietly Cost Us Our Ability to Use AI on Our Own ERP Data?](https://munishsethi.com/ai-sap-mcp-onprem-vs-cloud/): Why an on-premises SAP ECC system's direct SQL access makes it easier to connect an LLM/MCP server than S/4HANA Cloud's OData-only Virtual Data Model, with a real 8-hour dashboard example.
+- [Rebuilding a Production Azure Hub with an AI Agent - Part 1 (Why, Guardrails and Approach)](https://munishsethi.com/ai-azure-hub-rebuild-part1/): Part 1 - rebuilding a production Azure network hub as Bicep code with Claude Code: why we did it, the guardrails for letting an AI agent touch production, and the rehearsal plan.
+- [Rebuilding a Production Azure Hub with an AI Agent - Part 2 (Rehearsal and Cutover Night)](https://munishsethi.com/ai-azure-hub-rebuild-part2/): Part 2 - cutting production over to a new Azure hub in one night: freeze checks that caught config drift, the 15-step window, and a firmware issue found after go-live.
+
+## IT Operations & Security
+
+- [Build vs. Buy: An IT Operations and Security Dashboard in a Week - Part 1 (Architecture)](https://munishsethi.com/it-dashboard-build-vs-buy-part1/): Part 1 - why a small IT team built its own IT operations and security dashboard in a week with an LLM instead of buying one: read-only APIs, nightly snapshots, User/Device 360.
+- [Build vs. Buy: An IT Operations and Security Dashboard in a Week - Part 2 (Findings & Exceptions)](https://munishsethi.com/it-dashboard-build-vs-buy-part2/): Part 2 - the findings engine behind a home-built IT security dashboard: 60+ nightly checks, patch grace periods, N-1 tolerance, visible exceptions and a Top Fixes list for the monthly review.
+
+## Azure
+
+- [Certificate Based Authentication](https://munishsethi.com/azure-ad-certificate/): How to generate a certificate with OpenSSL, upload it to an Entra ID app registration, and use certificate-based authentication instead of client secrets.
+- [Download Azure Bill](https://munishsethi.com/azure-billing/): Programmatically downloading Azure billing/cost data via the REST API using certificate-based authentication and storing results in SQL Server with Python.
+- [Download Azure Resource](https://munishsethi.com/azure-resources/): Programmatically inventorying Azure resources and their tags with Python and syncing the results into a SQL Server database for governance and cost management.
+- [Query Recovery Services Vault](https://munishsethi.com/azure-query-recovery-services-vault/): Querying Azure Recovery Services Vault backup details with the Python SDK and a service principal for compliance reporting and operational analysis.
+- [Entra Users, User Groups and License Assignments](https://munishsethi.com/azure-ad-user/): Retrieving Entra ID users along with their group memberships and license assignments using Python and the Microsoft Graph API.
+- [Entra User Devices](https://munishsethi.com/azure-ad-user-devices/): Retrieving Entra ID device inventory and registered-user information programmatically with Python and the Microsoft Graph API.
+- [Orchestrating Scheduled Jobs (Container Instances)](https://munishsethi.com/azure-container-schedule/): Building a timezone-aware Python job scheduler for containerized environments using the schedule library, threading, and Supervisor for auto-start.
+- [DevOps Build Container](https://munishsethi.com/devops-build-container/): Explaining the Dockerfile and requirements.txt used to build a Python-based Azure Container Instance image, including SQL Server driver setup.
+- [DevOps Deploy Container IaC](https://munishsethi.com/devops-deploy-container-iac/): Deploying Azure Container Instances with a Bicep Infrastructure-as-Code template, including secure parameters sourced from Azure Key Vault.
+- [DevOps Deploy Container Github Actions](https://munishsethi.com/devops-deploy-container-github-action/): Running an Azure Container Instance Bicep deployment through a GitHub Actions workflow, covering build, push, and deploy steps.
+- [Building and Publishing a Custom Image](https://munishsethi.com/avd-custon-image-compute-gallery-part1/): Building a custom Azure Virtual Desktop image with Bicep and publishing it to the Azure Compute Gallery, including cleaning up old image versions.
+- [Deploying Azure Virtual Desktop (AVD) Desktops](https://munishsethi.com/avd-publish-part2/): Deploying Azure Virtual Desktop VMs from a custom Compute Gallery image with Bicep, including domain join via a service account and post-deployment validation.
+- [Cleanup Obsolete FSLogix Profiles (AVD)](https://munishsethi.com/avd-cleanup-obsolete-fsLogix-profiles/): A Bash script approach for identifying obsolete FSLogix profile containers in Azure Files based on last-modified date to cut storage costs and improve AVD performance.
+- [Business Continuity Program / Disaster Recovery - Part 1](https://munishsethi.com/azure-bcpdr-part1/)
+- [Business Continuity Program / Disaster Recovery - Part 2](https://munishsethi.com/azure-bcpdr-part2/)
+- [Business Continuity Program / Disaster Recovery - GitHub Action](https://munishsethi.com/azure-bcpdr-github-action/): Automating a full Azure backup-and-restore disaster recovery run end-to-end with GitHub Actions workflows for infrastructure, VM restore, and NIC attachment.
+- [Restore VM from RSV Backup - Part 1](https://munishsethi.com/azure-restore-from-backup-part1/): Part 1 of a two-part series automating Azure VM restore from Recovery Services Vault backups across regions using the restorevms.ps1 PowerShell script.
+- [Restore VM from RSV Backup - Part 2](https://munishsethi.com/azure-restore-from-backup-part2/): Part 2 covering NIC re-creation and IP re-assignment for Azure VMs restored from backup, using the attachnics.ps1 PowerShell script for true like-for-like DR.
+
+## Fabric
+
+- [Warehouse data import](https://munishsethi.com/fabric-wharehouse-fact-import/): A Python workflow for importing employee CSV data into Azure Fabric Data Warehouse using pyodbc and Azure Data Lake Storage Gen2.
+
+## Cisco Meraki, Nagios XI & Manage Engine
+
+- [Cisco Meraki Unused Devices](https://munishsethi.com/meraki-unused-device-sync/): Using the Meraki Dashboard API and Python to identify Meraki inventory devices that are not assigned to any network, for hardware utilization tracking.
+- [Cisco Meraki Devices Discovery and Nagios Integration](https://munishsethi.com/meraki-nagios-device-sync/): A Python workflow that syncs Cisco Meraki device inventory into Nagios XI monitoring, using SNMP OIDs for hostnames and checking firmware compliance.
+- [Integrating Monitoring System with ITSM System](https://munishsethi.com/monitoring-itsm-integration/): Integrating Nagios monitoring with ServiceDesk Plus ITSM using Python to automatically open and close tickets based on monitoring events.
+- [Deploying Cisco Meraki vMX](https://munishsethi.com/meraki-vm-deployment/): Deploying a Cisco Meraki vMX virtual appliance in Azure with a Bicep template for SD-WAN connectivity between Azure and on-premises locations.
+
+## Active Directory Domain Services
+
+- [Create ADDS User](https://munishsethi.com/adds-user-creation/): Automating Active Directory user creation and group assignment with Python and the ldap3 library, including secure connections and password setup.
+- [Update ADDS User](https://munishsethi.com/adds-user-update/): Updating standard and custom Active Directory user attributes in bulk with Python's ldap3 library via the update_existing_users_adds function.
+
+## SAP
+
+- [Setup PyRFC in your Container](https://munishsethi.com/sap-rfc-python-container/): A step-by-step guide to installing the SAP NetWeaver RFC SDK and building the PyRFC Python package for SAP integration in a container.
+- [Calling SAP RFC Function Modules from Python](https://munishsethi.com/sap-rfc-python/): Calling custom SAP ECC RFC function modules from Python using PyRFC, including passing parameters, retrieving tabular data, and exporting to CSV.
+- [Automating SAP System Start/Stop Operations](https://munishsethi.com/sap-system-start-stop/): A PowerShell solution for automating SAP ECC, BW, and Dispatch system start/stop operations with secure credential handling, logging, and email notifications.
+
+## O365
+
+- [Outlook Actionable Adaptive Card - Part 1](https://munishsethi.com/adaptive-card-consultant-review-part1/): How to build and send actionable Adaptive Card emails in Outlook with Python and Microsoft Graph so managers can review consultants directly from their inbox.
+- [Outlook Actionable Adaptive Card - Part 2](https://munishsethi.com/adaptive-card-consultant-review-part2/): A deep dive into securely receiving, verifying, and processing the manager's Adaptive Card response, including JWT validation of the Action-Authorization header.
+- [SharePoint Sites Enumeration](https://munishsethi.com/sharepoint-sites-enumeration/): Programmatically enumerating all SharePoint sites in a Microsoft 365 tenant using Python, the Microsoft Graph API, and certificate-based authentication.
+- [SharePoint Document Library Enumeration](https://munishsethi.com/sharepoint-site-library-enumeration/): Inventorying all files and folders across every SharePoint site and document library in a Microsoft 365 tenant using Python and the Microsoft Graph API.
+- [Migrate SharePoint Document Library to Azure File Share](https://munishsethi.com/sharepoint-site-library-to-azure-fileshare/): A multi-threaded Python solution for copying large volumes of files from SharePoint Online into Azure File Shares using chunked uploads for 30-50GB+ files.
+- [Concur Expense Report Aggregation](https://munishsethi.com/sap-concur-expense-reports-aggregation/): Automating SAP Concur expense report aggregation via OAuth2 and delivering organization-wide rollups to managers through interactive Adaptive Card email notifications.
+- [Get all Teams Phone Assignment(s)](https://munishsethi.com/teams-user-number-assignment/): Retrieving Microsoft Teams phone number assignments for Entra ID users by combining Python with PowerShell Teams modules.
+- [Deprovision User](https://munishsethi.com/deprovision-user/): Automating Microsoft 365 and Active Directory user deprovisioning with Python, including account disabling and reassigning OneDrive and mailbox access to a manager.
+- [Tenant Allow Block List - False Positive](https://munishsethi.com/tenantallowblocklist/): A technical case study diagnosing an O365 Tenant Allow/Block List false positive that blocked internal email after a user reported a message as phishing.
+- [O365 and Proofpoint Essentials - Part 1](https://munishsethi.com/email-o365-proofpoint-part1/): Part 1 of an email security series explaining the fundamentals of SPF, DKIM, and DMARC before integrating Office 365 with Proofpoint Essentials.
+- [O365 and Proofpoint Essentials - Part 2](https://munishsethi.com/email-o365-proofpoint-part2/): Part 2 covering the DNS records needed for O365 and Proofpoint email security, including SPF character-limit handling, DKIM CNAMEs, and DMARC.
+- [O365 and Proofpoint Essentials - Part 3](https://munishsethi.com/email-o365-proofpoint-part3/): Part 3 configuring Office 365 inbound/outbound connectors, an SMTP relay connector, and a transport rule to integrate Proofpoint Essentials mail flow.
+- [O365 and Proofpoint Essentials - Part 4](https://munishsethi.com/email-o365-proofpoint-part4/): Part 4 configuring Proofpoint Essentials domain relay, security features, warning tags, and DKIM key management to complete the O365 integration.
+- [O365 and Proofpoint Essentials - Part 5](https://munishsethi.com/email-o365-proofpoint-part5/)
+- [O365/Excel Automation via SPO](https://munishsethi.com/spo-o365_excel_automation/): Using Microsoft Graph API and Python to inject data into an Excel workbook stored on SharePoint Online, trigger native recalculation, and export refreshed charts to a PDF report.
+- [Migrating from Amazon WorkMail to Microsoft 365 - Part 1 (Tenant Setup & Mailbox Migration)](https://munishsethi.com/email-workmail-to-m365-part1/): Part 1 of a real-world migration guide from Amazon WorkMail to Microsoft 365, covering tenant setup, licensing, and IMAP mailbox migration ahead of AWS's WorkMail end of support.
+- [Migrating from Amazon WorkMail to Microsoft 365 - Part 2 (DNS Cutover, Catch-All & Cleanup)](https://munishsethi.com/email-workmail-to-m365-part2/): Part 2 of the WorkMail-to-M365 migration covering DNS cutover (MX, SPF, DKIM, DMARC), catch-all configuration, and decommissioning AWS WorkMail.
+- [New Outlook for Windows: The All Accounts View (and a Classic Outlook Style)](https://munishsethi.com/email-o365-new-outlook-features/): New Outlook for Windows finally has an All Accounts unified inbox, something classic Outlook never offered. Plus how to get the new Classic Outlook style early via Targeted Release.
+
+## UKG
+
+- [Secure File Transfer with UKG Dimensions](https://munishsethi.com/ukg-sftp-file-transfer/): Securely transferring and PGP-encrypting/decrypting files with UKG Dimensions SFTP using Python, pysftp, paramiko, and Azure Key Vault for credentials.
+- [Employee Verification via API](https://munishsethi.com/ukg-api-employee-verification/): Validating employee data consistency between UKG Dimensions and a source HR system like ADP after a Dell Boomi integration, using Python to compare and report discrepancies.
+- [Automating Integration Execution and Dataview extract](https://munishsethi.com/ukg-api-integration-and-dataview/): Automating UKG Dimensions integration execution (such as payroll exports) and DataView extraction via Hyperfind queries using Python.
+
+## Misc
+
+- [Proofpoint User Management](https://munishsethi.com/proofpoint-user-management/): Using the Proofpoint Essentials API and Python to mark service/shared/terminated accounts as functional accounts, reducing licensing costs.
+- [Clean GitHub Deployments](https://munishsethi.com/github-clean-deployments/): A Bash script using the GitHub CLI and jq to bulk-delete all deployments from a GitHub repository, since no UI option exists for this.
+- [Understanding DMARC/Spoofing, O365 with ProofPoint](https://munishsethi.com/proofpointo365connector/): How attackers bypassed Office 365 and Proofpoint MX record protections via .onmicrosoft.com domains, and the redirect-based SPF/DKIM/DMARC fix that closed the gap.
+- [Smart Home Automation with Home Assistant](https://munishsethi.com/smart-home-automation/): Deploying Home Assistant on Hyper-V to unify pool equipment WiFi timers, multi-zone audio, and security cameras into one smart home platform, including Matter pitfalls.
+
+## Optional
+
+- [Sitemap](https://munishsethi.com/sitemap.xml): every page with its last-updated date
