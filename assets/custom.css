@@ -67,3 +67,7 @@ body[data-md-page="index"] .md-sidebar--primary {
 .md-typeset .author-box__name {
   font-weight: 700;
 }
+.md-typeset .author-box__date {
+  font-weight: 400;
+  color: var(--md-default-fg-color--light);
+}
