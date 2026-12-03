@@ -1,6 +1,137 @@
 {% extends "base.html" %}
 
+{#- ---------------------------------------------------------------------------
+  Page classification used below.
+  - is_home:    the homepage
+  - is_about:   the About page (ProfilePage schema, no author box)
+  - is_private: anything under interview/ - never gets share tags, schema or
+                an author box (those pages are unlisted and noindex)
+  - is_article: every other page
+--------------------------------------------------------------------------- -#}
+{% set src = page.file.src_uri if page and page.file else "" %}
+{% set is_home = page and page.is_homepage %}
+{% set is_about = src == "about.md" %}
+{% set is_private = src.startswith("interview/") %}
+{% set is_article = page and not is_home and not is_about and not is_private %}
+
+{#- A "date: YYYY-MM-DD" in an article's front matter overrides the git
+    creation date (used where several articles were committed together).
+    It feeds the visible "created" date, article:published_time and the
+    BlogPosting datePublished. -#}
+{% if page and page.meta and page.meta.date and page.meta.date.isoformat %}
+  {% set d = page.meta.date %}
+  {% set _ = page.meta.update({
+    "git_creation_date_localized_raw_iso_date": d.isoformat(),
+    "git_creation_date_localized": '<span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="' ~ d.strftime("%B %-d, %Y") ~ '">' ~ d.strftime("%B %-d, %Y") ~ '</span>'
+  }) %}
+{% endif %}
+
 {% block extrahead %}
   <meta name="google-site-verification" content="rGvhhCws2Kkh_2j7lgAkmDrs7a8ZtKDwTJdnxL_m_mU" />
   <meta name="msvalidate.01" content="9869170E3DE4D60F1D140D32B60ABFDB" />
+
+  {% if page and not is_private %}
+    {% set site = config.site_url %}
+    {% set person_id = site ~ "#person" %}
+    {% set url = page.canonical_url or site %}
+    {% set title = config.site_name if is_home else (page.meta.title or page.title | striptags) %}
+    {% set desc = page.meta.description or config.site_description %}
+    {% set image = site ~ "assets/social-card.png" %}
+    {% set modified = page.meta.git_revision_date_localized_raw_iso_date %}
+    {#- Only emitted once the git plugin's creation date is enabled (batch 4) -#}
+    {% set published = page.meta.git_creation_date_localized_raw_iso_date %}
+
+    {#- Open Graph (LinkedIn, Facebook, Teams, Slack) and Twitter/X cards -#}
+    <meta property="og:site_name" content="{{ config.site_name }}" />
+    <meta property="og:type" content="{{ 'article' if is_article else 'website' }}" />
+    <meta property="og:title" content="{{ title }}" />
+    <meta property="og:description" content="{{ desc }}" />
+    <meta property="og:url" content="{{ url }}" />
+    <meta property="og:image" content="{{ image }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{ config.site_name }}: practical enterprise IT solutions" />
+    <meta property="og:locale" content="en_US" />
+    {% if is_article %}
+      <meta property="article:author" content="{{ site }}about/" />
+      {% if published %}<meta property="article:published_time" content="{{ published }}" />{% endif %}
+      {% if modified %}<meta property="article:modified_time" content="{{ modified }}" />{% endif %}
+    {% endif %}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ title }}" />
+    <meta name="twitter:description" content="{{ desc }}" />
+    <meta name="twitter:image" content="{{ image }}" />
+
+    {#- Structured data (schema.org JSON-LD) -#}
+    {% set person = {
+      "@type": "Person",
+      "@id": person_id,
+      "name": "Munish Sethi",
+      "url": site ~ "about/",
+      "jobTitle": "IT Director",
+      "sameAs": [
+        "https://www.linkedin.com/in/munish-sethi-a1a96b3",
+        "https://github.com/Munish-Sethi"
+      ],
+      "knowsAbout": [
+        "Model Context Protocol (MCP)", "AI agents", "Azure AI Foundry",
+        "Microsoft Azure", "Microsoft 365", "SAP", "IT automation"
+      ]
+    } %}
+    {% set website = {
+      "@type": "WebSite",
+      "@id": site ~ "#website",
+      "url": site,
+      "name": config.site_name,
+      "description": config.site_description,
+      "inLanguage": "en",
+      "publisher": {"@id": person_id}
+    } %}
+    {% set graph = [website, person] %}
+    {% if is_article %}
+      {% set post = {
+        "@type": "BlogPosting",
+        "@id": url ~ "#article",
+        "headline": title,
+        "description": desc,
+        "url": url,
+        "mainEntityOfPage": url,
+        "image": image,
+        "inLanguage": "en",
+        "author": {"@id": person_id, "name": "Munish Sethi", "url": site ~ "about/"},
+        "publisher": {"@id": person_id},
+        "isPartOf": {"@id": site ~ "#website"}
+      } %}
+      {% if published %}{% set _ = post.update({"datePublished": published}) %}{% endif %}
+      {% if modified %}{% set _ = post.update({"dateModified": modified}) %}{% endif %}
+      {% set _ = graph.append(post) %}
+    {% elif is_about %}
+      {% set _ = graph.append({
+        "@type": "ProfilePage",
+        "@id": url ~ "#profile",
+        "url": url,
+        "name": title,
+        "mainEntity": {"@id": person_id},
+        "isPartOf": {"@id": site ~ "#website"}
+      }) %}
+    {% endif %}
+    <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": graph} | tojson }}</script>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {{ super() }}
+  {% if is_article %}
+    <aside class="author-box" aria-label="About the author">
+      <p class="author-box__name">Written by <a href="{{ base_url }}/about/">Munish Sethi</a></p>
+      <p>IT Director with 25+ years in enterprise IT, writing hands-on guides to AI agents, Azure, Microsoft 365 and SAP drawn from real production projects.</p>
+      <p class="author-box__links">
+        <a href="{{ base_url }}/about/">About me</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/munish-sethi-a1a96b3" target="_blank" rel="noopener">LinkedIn</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/Munish-Sethi" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </aside>
+  {% endif %}
 {% endblock %}

@@ -1,0 +1,9 @@
+# Bulk edits that touched every article without changing its content.
+# Ignored by git-revision-date-localized (and GitHub blame) so each article's
+# "last updated" date reflects its last real edit.
+
+# Add unique meta descriptions to every article for SEO (2026-09-10)
+4a5a7bc92332ea697a762af33109a356c48cc65d
+
+# Add front-matter publish dates to 24 articles (2026-12-03)
+e568902e918dbb72ce98bee4d52bc221497f4300
