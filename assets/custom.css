@@ -71,3 +71,7 @@ body[data-md-page="index"] .md-sidebar--primary {
   font-weight: 400;
   color: var(--md-default-fg-color--light);
 }
+.md-typeset .author-box__creds {
+  font-size: 0.9em;
+  color: var(--md-default-fg-color--light);
+}
