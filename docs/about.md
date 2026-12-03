@@ -28,9 +28,9 @@ Before my current role, I spent 15 years at a global offshore drilling company. 
 
 ## Credentials
 
-- Microsoft Certified: **Azure Solutions Architect Expert**
-- Microsoft Certified: **DevOps Engineer Expert**
-- **Project Management Professional (PMP)**, Project Management Institute
+- Microsoft Certified: **Azure Solutions Architect Expert** ([verify on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/MunishSethi-3986/A5298BEFEB32BFCB?sharingId=C699ABE10E505DAD){target="_blank" rel="noopener"})
+- Microsoft Certified: **DevOps Engineer Expert** ([verify on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/MunishSethi-3986/1A3AFE9C78AE435B?sharingId=C699ABE10E505DAD){target="_blank" rel="noopener"})
+- **Project Management Professional (PMP)**, Project Management Institute ([verify on Credly](https://www.credly.com/badges/48ee487f-9c21-4225-b96a-f778ee3a0bbb/public_url){target="_blank" rel="noopener"})
 - **MBA**, Management, and **BS**, Computer Science & Mathematics, Angelo State University
 
 ## Connect
