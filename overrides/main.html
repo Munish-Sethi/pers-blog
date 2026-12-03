@@ -123,7 +123,19 @@
   {{ super() }}
   {% if is_article %}
     <aside class="author-box" aria-label="About the author">
-      <p class="author-box__name">Written by <a href="{{ base_url }}/about/">Munish Sethi</a></p>
+      {% set created = page.meta.git_creation_date_localized %}
+      {% set updated = page.meta.git_revision_date_localized %}
+      {% set created_iso = page.meta.git_creation_date_localized_raw_iso_date %}
+      {% set updated_iso = page.meta.git_revision_date_localized_raw_iso_date %}
+      <p class="author-box__name">
+        Written by <a href="{{ base_url }}/about/">Munish Sethi</a>
+        {%- if created %}
+          <span class="author-box__date"><span aria-hidden="true">·</span> Published <time datetime="{{ created_iso }}">{{ created }}</time></span>
+        {%- endif %}
+        {%- if updated and updated_iso != created_iso %}
+          <span class="author-box__date"><span aria-hidden="true">·</span> Updated <time datetime="{{ updated_iso }}">{{ updated }}</time></span>
+        {%- endif %}
+      </p>
       <p>IT Director with 25+ years in enterprise IT, writing hands-on guides to AI agents, Azure, Microsoft 365 and SAP drawn from real production projects.</p>
       <p class="author-box__links">
         <a href="{{ base_url }}/about/">About me</a>
